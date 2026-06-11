@@ -1,0 +1,45 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Ram",
+      "password": "ram123",
+      "watchList": {}
+    },
+    {
+      "id": "2",
+      "name": "Raj",
+      "password": "raj123",
+      "watchList": {}
+    },
+    {
+      "name": "Amisha",
+      "password": "ami",
+      "id": "3",
+      "watchList": {}
+    },
+    {
+      "name": "ganesh",
+      "password": "ganesh@123",
+      "id": "KWc1ayD"
+    },
+    {
+      "name": "fahad",
+      "password": "fahad@123",
+      "id": "Nd9Z3cb"
+    }
+  ],
+  "movies": [
+    {
+      "id": "1",
+      "name": "xxx",
+      "img": "xxx.jpg"
+    },
+    {
+      "id": "2",
+      "name": "yyy",
+      "img": "yyy.jpg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

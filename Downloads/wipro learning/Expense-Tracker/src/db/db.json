@@ -1,0 +1,42 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "firstName": "user",
+      "lastName": "user",
+      "email": "user@gmail.com",
+      "password": "user123"
+    },
+    {
+      "id": "2",
+      "firstName": "admin",
+      "lastName": "admin",
+      "email": "admin@gmail.com",
+      "password": "admin123"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "101",
+      "userId": 1,
+      "description": "Groceries",
+      "date": "2023-10-01",
+      "amount": 1000
+    },
+    {
+      "id": "102",
+      "userId": 2,
+      "description": "Office Supplies",
+      "date": "2023-10-06",
+      "amount": 120.5
+    },
+    {
+      "userId": 1,
+      "description": "Food",
+      "date": "2026-04-28",
+      "amount": 1300,
+      "id": "_Bu2x1DQ4xE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
